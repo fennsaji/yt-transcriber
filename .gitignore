@@ -1,0 +1,7 @@
+/target
+/models/
+/transcripts/
+/docs/superpowers/
+__pycache__/
+*.pyc
+.env
